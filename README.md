@@ -1,5 +1,7 @@
 # REDSTORM RESEARCH 🛡️
 
+🔭 Currently building **REVENANT** — a governed learning layer for the ARTEX autonomous pentest framework: https://github.com/Insider77Circle/REVENANT
+
 **Security for the agent layer, not the model layer.**
 
 AI red-team tooling: prompt-injection PoCs, adversarial testing, honeypots,
